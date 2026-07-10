@@ -45,7 +45,7 @@ function moverPieza(pieza, nuevaPosicion) {
 	let filaParaCoronar = pieza.color === 'bl' ? '8' : '1';
 
 	if (pieza.tipo === 'peon' && fila === filaParaCoronar) {
-		nuevoTipo = prompt(
+		let nuevoTipo = prompt(
 			'Ingrese el tipo de pieza a coronar: torre, caballo, alfil o reina. (Por defecto reina)'
 		);
 
@@ -100,9 +100,9 @@ function moverPieza(pieza, nuevaPosicion) {
 		// invertir letras
 		letras = letras.reverse();
 
-		let incrementoFilaxd = pieza.color === 'bl' ? -1 : 1;
+		let incrementoDeFila = pieza.color === 'bl' ? -1 : 1;
 		avanceDobleVerdadero =
-			letras[parseInt(columna) - 1] + (parseInt(fila) + incrementoFilaxd);
+			letras[parseInt(columna) - 1] + (parseInt(fila) + incrementoDeFila);
 	} else {
 		avanceDobleVerdadero = '';
 	}
