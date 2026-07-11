@@ -1,6 +1,5 @@
 const tabla = document.getElementById('tabla');
 const boton = document.getElementById('boton');
-const parrafo = document.getElementById('parrafo');
 const turno = document.getElementById('turnoActual');
 // let bando = 'bl';
 const randomNumber = (min, max) => Math.floor(Math.random() * (max - min + 1)) + min;
@@ -9,10 +8,6 @@ let bandoPrincipal = bando;
 let avanceDobleVerdadero = '';
 
 ActualizarTurno(bando, turno);
-
-boton.addEventListener('click', () => {
-	parrafo.hidden = !parrafo.hidden;
-});
 
 const imagenes = {
 	peon: {

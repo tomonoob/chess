@@ -71,31 +71,20 @@ button:hover {
 }
 
 .contenido-izquierdo {
-	float: left;
 	width: 20%;
+	bottom: -50px;
 	position: absolute;
-	bottom: -30px;
+	text-wrap: nowrap;
+	color: aliceblue;
+	font-size: 1.2em;
+	font-family: sans-serif;
+	font-weight: bold;
 }
 
 .contenido-central {
 	float: left;
 	width: 90%;
 	height: 90vh;
-}
-
-#parrafo,
-p {
-	position: absolute;
-	text-wrap: nowrap;
-	font-size: 1.2em;
-	font-family: sans-serif;
-	font-weight: bold;
-	color: aliceblue;
-}
-
-#parrafo {
-	top: 5px;
-	left: 150%;
 }
 
 p:nth-child(1) {
